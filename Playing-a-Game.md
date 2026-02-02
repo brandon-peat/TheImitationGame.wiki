@@ -11,7 +11,10 @@ The guesser writes a prompt, and the drawer draws from that prompt. The guesser 
 
 Rounds are timed.
 If a player runs out of time while writing a prompt, whatever they had typed in the box is submitted. If they had nothing in the box, a default prompt is submitted instead.
+
 If a player runs out of time while drawing, whatever was on the canvas at the time is submitted.
+
 If a player runs out of time while guessing, whatever they had selected (blue box) is submitted.
+
 
 The default prompt shown in the box is dynamically generated from a ChatGPT prompt.
