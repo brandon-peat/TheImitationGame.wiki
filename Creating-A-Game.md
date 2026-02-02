@@ -1,1 +1,1 @@
-(This demo)[https://files.catbox.moe/mm1urm.mp4] shows how creating and joining a game works.
+[This demo](https://files.catbox.moe/mm1urm.mp4) shows how creating and joining a game works.
