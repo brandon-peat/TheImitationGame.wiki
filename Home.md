@@ -4,6 +4,6 @@ In the demo videos, the tab on the left shows the host's (game creator's) perspe
 
 [Creating a Game](https://github.com/brandon-peat/TheImitationGame/wiki/Creating-A-Game)
 
-[Playing the Game](https://github.com/brandon-peat/TheImitationGame/wiki/Joining-The-Game)
+[Playing the Game](https://github.com/brandon-peat/TheImitationGame/wiki/Joining-the-Game)
 
 [Drawing Canvas Features](https://github.com/brandon-peat/TheImitationGame/wiki/Drawing-Canvas-Features)
